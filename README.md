@@ -11,5 +11,5 @@ Fitur Utama
 
 • Halaman Publik: Beranda (Hero Slider, Sambutan Pimpinan, Berita Terbaru, Pengumuman, Testimoni), Profil (Visi & Misi), Program Studi, Fasilitas, Galeri Kegiatan Kampus, Pencarian Berita, dan Tautan Sistem Informasi.
 • Panel Admin & Manajemen Hak Akses (Policy):
-	• Admin: Mengelola seluruh modul konten dan manajemen pengguna.
-	• Editor: Terbatas hanya mengelola modul Berita dan Pengumuman (akses ke manajemen pengguna otomatis ditolak 403).
+• Admin: Mengelola seluruh modul konten dan manajemen pengguna.
+• Editor: Terbatas hanya mengelola modul Berita dan Pengumuman (akses ke manajemen pengguna otomatis ditolak 403).
